@@ -1,0 +1,6 @@
+
+FROM eclipse-temurin:21-jre AS runtime
+WORKDIR /app
+COPY backend/target/numbertap-1.0.0.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java","-jar","/app/app.jar"]

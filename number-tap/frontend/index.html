@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Number Tap in Order</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Number Tap in Order</h1>
+
+    <section class="panel">
+      <div class="row">
+        <label>Player name</label>
+        <input id="playerName" placeholder="e.g., Asaf" maxlength="20" />
+      </div>
+      <div class="row">
+        <label>Grid size</label>
+        <select id="gridSize">
+          <option value="25" selected>5×5 (1–25)</option>
+          <option value="36">6×6 (1–36)</option>
+        </select>
+      </div>
+      <div class="row actions">
+        <button id="newGameBtn">New Game</button>
+        <button id="resetBtn" disabled>Reset</button>
+      </div>
+
+      <div id="status" class="status">Press “New Game” to start</div>
+      <div class="hud">
+        <div>Next: <span id="nextNumber">–</span></div>
+        <div>Timer: <span id="timer">0.000 s</span></div>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <div class="row results">
+        <button id="submitBtn" disabled>Submit Score</button>
+        <div id="submitStatus"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Leaderboard (Top 20)</h2>
+      <table id="board">
+        <thead><tr><th>#</th><th>Player</th><th>Size</th><th>Time (s)</th><th>Date</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <footer>
+      <small>Tip: tap numbers from 1 upward as fast as you can. Server verifies your run.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
